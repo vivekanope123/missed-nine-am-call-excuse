@@ -1,9 +1,10 @@
-"""A believable excuse for missing the 9 AM call, in one line.
+"""An excuse for missing the 9 AM call that people actually believe.
 
-Gate: one UTF-8 line, 1 to 120 characters, in /output/entry.txt.
-Judge order: believability, laugh landing inside the line,
-tightness, dodging worn alarm-clock/traffic/oversleeping excuses.
-Drafts weighted in that order, earliest criterion heaviest.
+Gate: /output/entry.txt, UTF-8, exactly one line, 1-120 characters.
+Judged on believability first, then a laugh that lands inside the
+line, then tightness, then avoiding the worn alarm-clock, traffic
+and oversleeping excuses. Drafts are weighted in that order, the
+earliest criterion carrying the most weight.
 """
 
 import os
