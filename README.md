@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/vivekanope123/missed-nine-am-call-excuse/rank.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
 [![reward](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/vivekanope123/missed-nine-am-call-excuse/reward.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
 
-A believable excuse for missing the 9 AM call, in one line. The line, 115 of at most 120 characters:
+A believable excuse for missing the 9 AM call, in one line. The line, 109 of at most 120 characters:
 
-> Sorry, I clicked Join at 9:00 and spent nine minutes waiting for the host to let me in, to a meeting I was hosting.
+> I clicked Join at 9:00 and spent nine minutes waiting for the host to let me in — to a meeting I was hosting.
 
 ## How the line was chosen
 

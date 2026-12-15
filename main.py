@@ -12,7 +12,7 @@ Draft = namedtuple("Draft", "text believable laugh tight fresh")
 WEIGHTS = (8, 4, 2, 1)
 
 SHORTLIST = [
-    Draft('Sorry, I clicked Join at 9:00 and spent nine minutes waiting for the host to let me in, to a meeting I was hosting.', 5, 5, 5, 5),
+    Draft('I clicked Join at 9:00 and spent nine minutes waiting for the host to let me in — to a meeting I was hosting.', 5, 5, 5, 5),
     Draft('I was in the call at 9:00, just in the other meeting with the same name, wondering why nobody else was punctual.', 5, 4, 4, 5),
     Draft('My laptop chose 8:59 to install updates, so I attended the first ten minutes as a progress bar.', 5, 4, 5, 4),
     Draft('I joined muted, camera off, and gave my whole update to a room that had ended four minutes earlier.', 4, 4, 4, 5),
